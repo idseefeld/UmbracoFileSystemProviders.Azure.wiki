@@ -1,3 +1,4 @@
+# How to get Shared Access Signatures for an alternative authentication?
 Meanwhile the **M**icrosoft **A**zure **S**torage **E**xplorer is a powerfull tool to deal with your Azure Storages.
 Read more details and download _MASE_ on: https://docs.microsoft.com/de-de/azure/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows
 In this article I give you a short walkthrough the menus of _MASE_ for getting _SAS_ tokens.
