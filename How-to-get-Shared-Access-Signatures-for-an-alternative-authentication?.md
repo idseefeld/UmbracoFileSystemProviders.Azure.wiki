@@ -14,6 +14,6 @@ This is defined directly on a certain servcie e.g. blob container. It may grant 
 Service SAS can reference an Access Policy which is also can be defined for each blob container. This gives you a simple way to withdraw / invalidate such SASs without renewing the Shared Access Key.
 
 ## Let's start with account sas
-![Account level context menu](https://github.com/idseefeld/UmbracoFileSystemProviders.Azure/blob/develop/wiki/images/MASE-account-sas.png)
-![Account SAS for read, write, delete, list on blob valid for 100 years](https://github.com/idseefeld/UmbracoFileSystemProviders.Azure/blob/develop/wiki/images/MASE-account-sas-dialog-blob-110y.png)
-![Account SAS create result dialog](https://github.com/idseefeld/UmbracoFileSystemProviders.Azure/blob/develop/wiki/images/MASE-account-sas-create-result-dialog.png)
+![Account level context menu](https://github.com/idseefeld/wiki/blob/master/MASE/MASE-account-sas.png)
+![Account SAS for read, write, delete, list on blob valid for 100 years](https://github.com/idseefeld/wiki/blob/master/MASE/MASE-account-sas-dialog-blob-110y.png)
+![Account SAS create result dialog](https://github.com/idseefeld/wiki/blob/master/MASE/MASE-account-sas-create-result-dialog.png)
