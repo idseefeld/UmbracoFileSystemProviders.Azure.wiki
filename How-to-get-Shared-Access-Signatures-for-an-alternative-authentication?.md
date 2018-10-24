@@ -43,5 +43,8 @@ _MASE_ does not provide a _connection string_ for service SAS tokens. But you ca
 4. suffix the result with: ;BlobEndpoint=https://[accountName].blob.core.windows.net/;
 
 ```xml
-SharedAccessSignature=sv=2018-03-28&si=private-1658A19C7A4-read&sr=c&sig=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX;BlobEndpoint=https://[accountName].blob.core.windows.net/;
+SharedAccessSignature=sv=2018-03-28&amp;si=private-1658A19C7A4-read&amp;sr=c&amp;sig=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX;BlobEndpoint=https://[accountName].blob.core.windows.net/;
 ```
+**Important:** The UmbracoFileSystemProviders.Azure needs read, write, delete and list permissions!
+
+For further details read https://docs.microsoft.com/en-us/rest/api/storageservices/delegating-access-with-a-shared-access-signature and sub sections.
