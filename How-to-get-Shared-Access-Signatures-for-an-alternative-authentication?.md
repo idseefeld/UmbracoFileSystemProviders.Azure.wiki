@@ -13,4 +13,5 @@ This is defined on account level. Even with full rights configured it has some l
 This is defined directly on a certain servcie e.g. blob container. It may grant read, write, delete and list permissions.
 Service SAS can reference an Access Policy which is also can be defined for each blob container. This gives you a simple way to withdraw / invalidate such SASs without renewing the Shared Access Key.
 
-
+## Let's start with account sas
+![Account level context menu](/wiki/images/MASE-account-sas.png)
