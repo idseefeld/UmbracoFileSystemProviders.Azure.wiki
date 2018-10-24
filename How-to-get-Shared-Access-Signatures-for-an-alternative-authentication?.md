@@ -3,7 +3,14 @@ Meanwhile the **M**icrosoft **A**zure **S**torage **E**xplorer is a powerfull to
 Read more details and download MASE on: https://docs.microsoft.com/de-de/azure/vs-azure-tools-storage-manage-with-storage-explorer?tabs=windows
 In this article I give you a short walkthrough the menus of MASE for getting SAS tokens.
 There are two different kinds of SAS tokens:
-1. Account SAS
-These are defined for the whole storage account
 
-2. Service SAS
+**1. Account SAS**
+
+This is defined on account level. Even with full rights configured it has some limititaions compared to Shared Key authentication. 
+
+**2. Service SAS**
+
+This is defined directly on a certain servcie e.g. blob container. It may grant read, write, delete and list permissions.
+Service SAS can reference an Access Policy which is also can be defined for each blob container. This gives you a simple way to withdraw / invalidate such SASs without renewing the Shared Access Key.
+
+
